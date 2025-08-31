@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Alerta de Producción",
+  "version": "1.0",
+  "description": "Muestra un mensaje de advertencia en entornos críticos.",
+  "content_scripts": [
+    {
+      "matches": ["https://url_base/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
